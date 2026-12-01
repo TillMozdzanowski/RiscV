@@ -1,0 +1,40 @@
+﻿# Generated tool projects and temporary files
+/Project_vivado/
+/Vivado/
+/tmp/
+**/work/
+**/xsim.dir/
+**/.Xil/
+
+# Simulation and FPGA tool output
+*.wlf
+*.vcd
+*.fst
+*.vvp
+*.log
+*.jou
+*.pb
+*.wdb
+*.wcfg
+*.str
+*.dcp
+*.bit
+*.bin
+*.xpr
+*.mpf
+*.mti
+
+# Compiled firmware and intermediate files
+*.o
+*.elf
+*.map
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated Vivado simulation models
+/Milestone_3/sim/blk_mem_gen_v8_4.v
+/Milestone_3/sim/data_sram.v
